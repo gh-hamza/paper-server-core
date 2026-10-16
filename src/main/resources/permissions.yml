@@ -1,0 +1,57 @@
+settings:
+  op-bypass: true
+  default-group: default
+  messages:
+    no-command: "&cDu darfst den Befehl &f/{command} &cnicht benutzen."
+
+groups:
+  default:
+    prefix: "&7Spieler &8|"
+    tag-color: indigo
+    weight: 1
+    permissions:
+      - group.default
+    commands:
+      can-use: false
+      allowed: []
+      tab: []
+
+  moderator:
+    prefix: "&1Moderator &8|"
+    tag-color: gray
+    weight: 50
+    permissions:
+      - group.moderator
+      - essentials.msg
+      - essentials.reply
+    commands:
+      can-use: true
+      allowed:
+        - msg
+        - r
+        - help
+      tab:
+        - msg
+        - r
+        - help
+
+  owner:
+    prefix: "&4Inhaber &8|"
+    tag-color: dark_red
+    weight: 100
+    permissions:
+      - group.owner
+      - minecraft.command.kick
+      - minecraft.command.ban
+      - server.permission
+    commands:
+      can-use: true
+      allowed:
+        - "*"
+      tab:
+        - "*"
+
+players:
+  39236d2a-b751-41c8-a31c-71b92bc3697f:
+    group: owner
+    name: Ashalinux
