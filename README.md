@@ -1,36 +1,37 @@
 # Paper Server Core
 
-**A lightweight core plugin for Paper servers – permissions, chat, tablist, scoreboard and player tags in one place.**
+**Schlankes Kern-Plugin für Paper-Server: Rechteverwaltung, Chat, Tablist, Scoreboard und Spieler-Tags an einem Ort.**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Paper](https://img.shields.io/badge/Paper-1.21-0A84FF?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-3D3929?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-21-7A2332?style=flat-square)
+![Paper](https://img.shields.io/badge/Paper-1.21-26272B?style=flat-square)
+![Maven](https://img.shields.io/badge/Build-Maven-26272B?style=flat-square)
+![Lizenz](https://img.shields.io/badge/Lizenz-MIT-26272B?style=flat-square)
 
-<br />
+## Funktionen
 
-## Features
+| Modul | Beschreibung |
+|:--|:--|
+| **Rechteverwaltung** | Einfaches Gruppensystem mit eigenem Event bei Gruppenänderungen |
+| **Chat** | Formatierter Chat mit Gruppenpräfixen |
+| **Tablist** | Eigene Kopf- und Fußzeile, sortierte Spielernamen |
+| **Scoreboard** | Seitenleiste mit Live-Informationen |
+| **Spieler-Tags** | Präfixe über den Köpfen der Spieler |
+| **Zufalls-Teleport** | `/rtp` an einen sicheren, zufälligen Ort |
+| **Befehlsschutz** | Blendet Serverbefehle in der Tab-Vervollständigung aus |
+| **Login-Verwaltung** | Behandlung von Betreten und Verlassen des Servers |
 
-- **Permissions** – simple group system with a custom group-update event
-- **Chat** – formatted chat with group prefixes
-- **Tablist** – custom header, footer and sorted player names
-- **Scoreboard** – sidebar with live player info
-- **Player tags** – prefixes above player heads
-- **Random teleport** – `/rtp` to a safe random location
-- **Anti-tab** – hides server commands from tab completion
-- **Login listener** – join and quit handling
-
-<br />
-
-## Building
+## Build
 
 ```bash
 mvn package
 ```
 
-Copy the jar from `target/` into your server's `plugins/` folder.
+Die JAR-Datei aus `target/` in den Ordner `plugins/` des Servers kopieren.
 
-<br />
+## Lizenz
 
-## License
+Veröffentlicht unter der [MIT-Lizenz](LICENSE).
 
-Released under the [MIT License](LICENSE).
+---
+
+<sub>Entwickelt von Hamza ([gh-hamza](https://github.com/gh-hamza))</sub>
